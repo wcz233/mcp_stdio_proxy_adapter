@@ -1,5 +1,7 @@
 # MCP stdio proxy adapter
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Thin Codex-facing stdio adapter for an independent `mcp_server`. The adapter reads
 JSON-RPC lines from stdin and forwards length-prefixed frames over a named pipe,
 Unix-domain socket, plaintext TCP, or mutually authenticated TLS 1.3 TCP.
@@ -41,3 +43,7 @@ When `mtls.server_name` is empty, `--host` is used for certificate SAN validatio
 An mTLS-capable build may run in plaintext only when `MCP_TCP_SECURITY=plaintext` and
 the selected JSON also has `enabled=false`. A plaintext-only build rejects
 `MCP_TCP_SECURITY=mtls`.
+
+## License
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`).
